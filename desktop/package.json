@@ -1,0 +1,9 @@
+{
+  "name": "tax-return-desk-desktop-build",
+  "private": true,
+  "description": "Build tools for the macOS app. The app itself needs none of these at run time.",
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "electron": "^41.7.1"
+  }
+}
